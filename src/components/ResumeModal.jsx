@@ -35,14 +35,14 @@ export default function ResumeModal({ isOpen, onClose }) {
           <div className="flex items-center gap-3">
             <FileText className="w-4 h-4 text-silver-300" />
             <span className="font-mono text-xs tracking-widest text-white uppercase">
-              AKSHAY_SISODIA_RESUME.PDF
+              AKSHAY_RESUME.PDF
             </span>
           </div>
 
           <div className="flex items-center gap-4">
             <a
               href={PERSONAL_INFO.resumeUrl}
-              download="Akshay_Sisodia_Resume.pdf"
+              download="Akshay_Resume.pdf"
               className="font-mono text-xs text-silver-300 hover:text-white flex items-center gap-1.5 px-3 py-1.5 border border-white/10 hover:border-white/30 transition-colors"
             >
               <Download className="w-3.5 h-3.5" />

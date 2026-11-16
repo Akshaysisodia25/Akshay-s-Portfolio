@@ -33,7 +33,7 @@ export default function ResumeSection({ onOpenResume }) {
 
           <a
             href={PERSONAL_INFO.resumeUrl}
-            download="Akshay_Sisodia_Resume.pdf"
+            download="Akshay_Resume.pdf"
             data-cursor="link"
             className="px-8 py-4 border border-white/20 text-white font-mono text-xs tracking-[0.2em] uppercase hover:border-white/70 hover:bg-white/[0.04] transition-all duration-300 flex items-center gap-2"
           >

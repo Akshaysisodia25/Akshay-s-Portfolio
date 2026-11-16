@@ -12,7 +12,7 @@ export const PERSONAL_INFO = {
   location: "India",
   github: "https://github.com/Akshaysisodia25",
   linkedin: "https://www.linkedin.com/in/akshay-sisodia-b5a712376/",
-  resumeUrl: "/assets/resume/Akshay_Sisodia_Resume.pdf",
+  resumeUrl: "/assets/resume/Akshay_Resume.pdf",
   editorialImage: "/assets/about/akshay-editorial.jpg",
   athleticImage: "/assets/taekwondo/akshay-athletic.jpg",
   availability: "AVAILABLE FOR PROJECTS • COLLABORATION • OPPORTUNITIES"
@@ -74,24 +74,6 @@ export const PROJECTS = [
       "Designed and implemented interactive community focus rooms with persistent state",
       "Built clean, responsive user interfaces using modular React components and modern CSS",
       "Integrated interval timers and productivity sprints to encourage peer-driven focus"
-    ]
-  },
-  {
-    number: "04",
-    title: "AKSHARK",
-    category: "Fitness E-Commerce Platform",
-    editorialQuote: "ENGINEERED PERFORMANCE APPAREL & ATHLETIC ESSENTIALS.",
-    description: "A fitness-focused e-commerce application born out of real-world challenges in sourcing authentic gym equipment, lifting apparel, supplements, and workout accessories under a unified, high-performance digital storefront.",
-    role: "FRONTEND DEVELOPER",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
-    image: "/assets/projects/akshark-home.png",
-    year: "2025",
-    github: "https://github.com/Akshaysisodia25/Gymshark-by-akshay",
-    demo: "https://gymshark-by-akshay-x7mx.vercel.app/",
-    highlights: [
-      "Engineered an intuitive e-commerce catalog with multi-category filtering",
-      "Applied core frontend design principles for high responsiveness across viewport sizes",
-      "Developed interactive shopping cart workflows and dynamic product presentations"
     ]
   }
 ];
@@ -210,7 +192,7 @@ export const EDUCATION_DATA = [
     institution: "Newton School of Technology (SVYASA)",
     degree: "Bachelor of Technology — Computer Science",
     period: "2025 – 2029",
-    grade: "Grade: 7.12 / 10.0",
+    grade: "Grade: 7.5 / 10.0",
     highlight: "Focused on Software Development, Data Structures & Algorithms, Backend Engineering, and Computer Science fundamentals."
   },
   {
