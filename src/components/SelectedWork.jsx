@@ -1,8 +1,37 @@
-import React from 'react';
+import React, { useRef, useState } from 'react';
 import { PROJECTS } from '../data/portfolioData';
-import { Github, ArrowUpRight } from 'lucide-react';
+import { Github, ArrowUpRight, Maximize2, ArrowLeft, ArrowRight, X, Images } from 'lucide-react';
+
+const gallery = PROJECTS.filter(project => project.image);
+
+function Screenshot({ project, onOpen }) {
+  return (
+    <button type="button" data-cursor="link" onClick={() => onOpen(project)}
+      aria-label={`Enlarge ${project.title} screenshot`}
+      className="group/shot relative block w-full overflow-hidden rounded-sm border border-white/15 bg-[#111114] focus-visible:outline-white">
+      <img src={project.image} alt={`${project.title} screenshot`} loading="lazy" decoding="async"
+        className="aspect-video w-full object-contain motion-safe:transition-transform duration-500 group-hover/shot:scale-[1.015]" />
+      <span className="absolute bottom-3 right-3 bg-black/80 p-2 text-white rounded-sm">
+        <Maximize2 size={16} />
+      </span>
+    </button>
+  );
+}
 
 export default function SelectedWork() {
+  const dialog = useRef(null);
+  const [index, setIndex] = useState(0);
+  const current = gallery[index];
+
+  function showScreenshot(project) {
+    setIndex(gallery.indexOf(project));
+    dialog.current.showModal();
+  }
+
+  function move(step) {
+    setIndex(value => (value + step + gallery.length) % gallery.length);
+  }
+
   return (
     <section id="work" className="relative w-full py-28 md:py-40 bg-[#050505] border-t border-white/[0.08]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -17,13 +46,17 @@ export default function SelectedWork() {
             </h2>
           </div>
           <div className="mt-6 md:mt-0 font-mono text-xs text-silver-400 tracking-[0.2em] uppercase">
-            // {PROJECTS.length} PROJECTS
+            {PROJECTS.length} PROJECTS
+            <button type="button" onClick={() => showScreenshot(gallery[0])} data-cursor="link"
+              className="mt-3 flex items-center gap-2 border border-white/25 px-4 py-3 text-white hover:bg-white/10">
+              <Images size={16} /> View {gallery.length} screenshots
+            </button>
           </div>
         </div>
 
         {/* Full-Width Project Experiences */}
         <div className="space-y-32 md:space-y-44">
-          {PROJECTS.filter(project => project.image).map((project, index) => {
+          {PROJECTS.filter(project => project.highlights).map((project, index) => {
             const isEven = index % 2 === 1;
 
             return (
@@ -55,19 +88,8 @@ export default function SelectedWork() {
                       isEven ? 'lg:order-2' : 'lg:order-1'
                     }`}
                   >
-                    <div className="relative overflow-hidden border border-white/10 bg-[#0a0a0d] group/img rounded-sm shadow-[0_15px_40px_rgba(0,0,0,0.8)]">
-                      <img
-                        src={project.image}
-                        alt={`${project.title} Architectural Preview`}
-                        className="w-full h-auto object-cover transform group-hover/img:scale-[1.03] transition-transform duration-700 ease-out"
-                        loading="lazy"
-                      />
+                    <Screenshot project={project} onOpen={showScreenshot} />
 
-                      {/* Overlay Shimmer on Hover */}
-                      <div className="absolute inset-0 bg-gradient-to-tr from-white/[0.03] to-transparent pointer-events-none opacity-0 group-hover/img:opacity-100 transition-opacity duration-500" />
-                    </div>
-
-                    {/* Secondary Detail Image or Logo for Project 2 */}
                     {project.secondaryImage && (
                       <div className="mt-4 grid grid-cols-2 gap-4">
                         <div className="border border-white/[0.06] bg-[#0c0c10] p-2 overflow-hidden">
@@ -187,8 +209,13 @@ export default function SelectedWork() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-x-12">
-          {PROJECTS.filter(project => !project.image).map(project => (
+          {PROJECTS.filter(project => !project.highlights).map(project => (
             <article key={project.title} className="flex flex-col border-t border-white/15 py-10">
+              {project.image && (
+                <div className="mb-6">
+                  <Screenshot project={project} onOpen={showScreenshot} />
+                </div>
+              )}
               <div className="font-mono text-xs uppercase tracking-widest text-silver-400">
                 {project.number} / {project.category}
               </div>
@@ -208,6 +235,26 @@ export default function SelectedWork() {
           ))}
         </div>
       </div>
+      <dialog ref={dialog} aria-label="Project screenshots" data-lenis-prevent=""
+        className="project-gallery m-auto w-[94vw] max-w-6xl bg-[#101012] text-white border border-white/15 backdrop:bg-black/90"
+        onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}
+        onKeyDown={event => {
+          if (event.key === 'ArrowLeft') move(-1);
+          if (event.key === 'ArrowRight') move(1);
+        }}>
+        <div className="flex items-center justify-between gap-2 p-3 sm:px-6">
+          <span aria-live="polite" className="font-mono text-xs sm:text-sm uppercase">
+            {index + 1} / {gallery.length} &nbsp; {current.title}
+          </span>
+          <div className="flex">
+            <button type="button" aria-label="Previous screenshot" className="p-3 hover:bg-white/10" onClick={() => move(-1)}><ArrowLeft size={19} /></button>
+            <button type="button" aria-label="Next screenshot" className="p-3 hover:bg-white/10" onClick={() => move(1)}><ArrowRight size={19} /></button>
+            <button type="button" aria-label="Close gallery" className="p-3 hover:bg-white/10" onClick={() => dialog.current.close()}><X size={19} /></button>
+          </div>
+        </div>
+        <img key={current.image} src={current.image} alt={`${current.title} screenshot`}
+          className="w-full max-h-[75dvh] object-contain bg-black" />
+      </dialog>
     </section>
   );
 }

@@ -55,6 +55,7 @@ export const PROJECTS = [
   },
   {
     number: "03",
+    image: "/assets/projects/gymflow.webp",
     title: "GymFlow",
     category: "Gym operations",
     description: "I built web and Android tools for TDBD Gym and Fitness Care in Yamunanagar. Staff can move paper records online, track memberships, record QR check-ins and reconcile daily cash.",
@@ -62,6 +63,7 @@ export const PROJECTS = [
   },
   {
     number: "04",
+    image: "/assets/projects/fuelsos.webp",
     title: "FuelSOS",
     category: "Web & Android simulation",
     description: "Drivers can compare simulated roadside providers in Yamunanagar and follow a booking from quote to arrival. The Android app uses GPS to select a demo area and stores booking history on the device.",
@@ -70,6 +72,7 @@ export const PROJECTS = [
   },
   {
     number: "05",
+    image: "/assets/projects/studylens.webp",
     title: "StudyLens AI",
     category: "Document search",
     description: "Students can ask questions about a PDF or a shared Google Drive folder and check the cited passages. I built batch indexing for large files and used Ollama to run retrieval and generation locally.",
@@ -93,6 +96,7 @@ export const PROJECTS = [
   },
   {
     number: "08",
+    image: "/assets/projects/android-connect.webp",
     title: "Android Connect",
     category: "macOS utility",
     description: "I built a native Mac interface around a customized scrcpy engine. Users can mirror an Android screen over USB or Wi-Fi and control the phone with trackpad gestures.",
@@ -115,6 +119,7 @@ export const PROJECTS = [
   },
   {
     number: "11",
+    image: "/assets/projects/akshark.webp",
     title: "Akshark",
     category: "Fitness storefront",
     description: "I built a Gymshark-inspired storefront interface to practice arranging fitness products, category navigation and shopping controls with HTML and CSS.",

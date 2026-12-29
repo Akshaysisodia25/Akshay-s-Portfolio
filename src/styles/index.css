@@ -104,3 +104,18 @@ body {
   }
 }
 
+
+/* The native dialog sits above the custom pointer. */
+html:has(.project-gallery[open]) {
+  overflow: hidden;
+}
+
+.custom-cursor-active .project-gallery,
+.custom-cursor-active .project-gallery * {
+  cursor: auto !important;
+}
+
+.custom-cursor-active .project-gallery button,
+.custom-cursor-active .project-gallery button * {
+  cursor: pointer !important;
+}
