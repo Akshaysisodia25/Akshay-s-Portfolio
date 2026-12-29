@@ -21,35 +21,16 @@ export const PERSONAL_INFO = {
 export const PROJECTS = [
   {
     number: "01",
-    title: "AKSHAY SISODIA — PERSONAL PORTFOLIO",
-    category: "Cinematic Digital Experience & Portfolio",
-    editorialQuote: "ENGINEERING AT THE INTERSECTION OF CRAFTSMANSHIP, CODE, AND MOTION.",
-    description: "A cinematic, interactive personal portfolio designed and developed to showcase my software engineering skills, full-stack projects, technical experience, and problem-solving approach. Built with a modern React-based architecture featuring immersive scroll interactions, responsive design, smooth animations, and a premium visual experience.",
-    role: "CREATIVE DEVELOPER & ARCHITECT",
-    technologies: ["React", "Tailwind CSS", "Three.js", "Lenis", "Vite", "JavaScript"],
-    image: "/assets/projects/portfolio-home.png",
-    year: "2026",
-    github: "https://github.com/Akshaysisodia25/Akshay-s-Portfolio",
-    demo: null, // Deployed live URL will be connected upon hosting
-    highlights: [
-      "Engineered custom Three.js WebGL kinetic turbine sculpture responding to mouse parallax",
-      "Integrated Lenis smooth momentum scrolling with dynamic context-aware magnetic cursor",
-      "Built fully decoupled, responsive React component architecture with zero template bloat"
-    ]
-  },
-  {
-    number: "02",
     title: "TDBD ENGINEERING PLATFORM",
-    category: "Full-Stack Enterprise & Infrastructure",
-    editorialQuote: "PRECISION CIVIL ENGINEERING MEETS MODERN FULL-STACK ARCHITECTURE.",
-    description: "A comprehensive production-grade web platform and backend system engineered for TDBD Engineering Works, India's leading house lifting and building shifting firm. Features a decoupled REST API architecture, secured administrative control portal, dynamic elevation project galleries, and real-time consultation management.",
+    category: "House Lifting & Building Shifting",
+    editorialQuote: "From project photos to a consultation request.",
+    description: "I built this site for TDBD Engineering Works, my family’s house lifting and building shifting business. Visitors can browse completed jobs and request a consultation. Staff manage enquiries through a protected admin portal.",
     role: "FULL-STACK DEVELOPER",
     technologies: ["React", "Node.js", "Express", "PostgreSQL", "Prisma ORM", "Tailwind CSS"],
     image: "/assets/projects/houselifting-home.png",
     secondaryImage: "/assets/projects/tdbd-case.svg",
     logoImage: "/assets/projects/tdbd-logo.png",
     year: "2026",
-    github: "https://github.com/Akshaysisodia25/houselifting",
     demo: "https://houselifting.vercel.app/",
     highlights: [
       "Engineered full decoupled client-server architecture with Express and Vite",
@@ -59,30 +40,109 @@ export const PROJECTS = [
     ]
   },
   {
-    number: "03",
+    number: "02",
     title: "ZENITH",
     category: "Collaborative Digital Workspace",
     editorialQuote: "BUILDING A SPACE FOR PEOPLE TO BUILD THEMSELVES.",
-    description: "A collaborative online workspace designed to help users join virtual groups for studying, meditation, workouts, and goal-oriented activities. Features interactive community focus rooms, synchronized pomodoro intervals, and goal tracking.",
-    role: "DEVELOPER",
+    description: "Zenith brings people together in virtual rooms for studying, meditation, exercise and personal goals. I built the responsive React interface and handled deployment.",
+    role: "Frontend UI & deployment \u00b7 Team project",
     technologies: ["React", "JavaScript", "HTML5", "CSS3"],
     image: "/assets/projects/zenith-home.png",
     year: "2026",
     github: "https://github.com/Akshaysisodia25/Zenith",
     demo: "https://zenith-tawny-six.vercel.app/",
-    highlights: [
-      "Designed and implemented interactive community focus rooms with persistent state",
-      "Built clean, responsive user interfaces using modular React components and modern CSS",
-      "Integrated interval timers and productivity sprints to encourage peer-driven focus"
-    ]
-  }
+    highlights: ["Designed the room interface for four activity categories", "Added timer controls for shared focus sessions", "Deployed the frontend to Vercel"],
+  },
+  {
+    number: "03",
+    title: "GymFlow",
+    category: "Gym operations",
+    description: "I built web and Android tools for TDBD Gym and Fitness Care in Yamunanagar. Staff can move paper records online, track memberships, record QR check-ins and reconcile daily cash.",
+    technologies: ["React", "Expo", "Express", "Supabase", "Railway"],
+  },
+  {
+    number: "04",
+    title: "FuelSOS",
+    category: "Web & Android simulation",
+    description: "Drivers can compare simulated roadside providers in Yamunanagar and follow a booking from quote to arrival. The Android app uses GPS to select a demo area and stores booking history on the device.",
+    technologies: ["JavaScript", "Node.js", "SQLite", "React Native", "Expo"],
+    demo: "https://fuelsos-v6-demo.vercel.app/",
+  },
+  {
+    number: "05",
+    title: "StudyLens AI",
+    category: "Document search",
+    description: "Students can ask questions about a PDF or a shared Google Drive folder and check the cited passages. I built batch indexing for large files and used Ollama to run retrieval and generation locally.",
+    technologies: ["Python", "FastAPI", "Ollama", "SQLite", "Google Drive API"],
+    github: "https://github.com/Akshaysisodia25/StudyLens-AI",
+  },
+  {
+    number: "06",
+    title: "QueueLess AI",
+    category: "Queue management",
+    description: "Five agents coordinate tasks such as finding a service and booking a slot. The dashboard receives live queue updates through Socket.IO.",
+    technologies: ["TypeScript", "React", "Prisma", "PostgreSQL", "Socket.IO", "n8n"],
+    github: "https://github.com/Akshaysisodia25/Queueless",
+  },
+  {
+    number: "07",
+    title: "CampusFind",
+    category: "Campus lost and found",
+    description: "On the CampusFind team, I built the noticeboard feed, category tags and API endpoints for posting and filtering lost items with photos. I also connected the React app to shared authentication state.",
+    technologies: ["React", "Express", "Prisma", "PostgreSQL"],
+  },
+  {
+    number: "08",
+    title: "Android Connect",
+    category: "macOS utility",
+    description: "I built a native Mac interface around a customized scrcpy engine. Users can mirror an Android screen over USB or Wi-Fi and control the phone with trackpad gestures.",
+    technologies: ["SwiftUI", "ADB", "scrcpy"],
+    github: "https://github.com/Akshaysisodia25/AndroidConnect",
+  },
+  {
+    number: "09",
+    title: "CrestRun GT",
+    category: "Browser racing game",
+    description: "I built a 3D racing circuit with a castle, roadside buildings and moving cars. The game renders the track, vehicle shadows and a course map in the browser.",
+    technologies: ["JavaScript", "Three.js", "WebGL"],
+  },
+  {
+    number: "10",
+    title: "Studio Reference",
+    category: "3D headphone configurator",
+    description: "Visitors can rotate a headphone model and compare obsidian, titanium and copper finishes. Scroll animations guide them through the product details.",
+    technologies: ["React", "TypeScript", "Three.js", "GSAP"],
+  },
+  {
+    number: "11",
+    title: "Akshark",
+    category: "Fitness storefront",
+    description: "I built a Gymshark-inspired storefront interface to practice arranging fitness products, category navigation and shopping controls with HTML and CSS.",
+    technologies: ["HTML", "CSS", "Font Awesome"],
+    github: "https://github.com/Akshaysisodia25/Gymshark-by-akshay",
+  },
+  {
+    number: "12",
+    title: "Streaming Homepage",
+    category: "Frontend study",
+    description: "I recreated a streaming catalogue layout with a navigation bar for movies, TV shows and live TV, plus rows of artwork.",
+    technologies: ["HTML", "CSS"],
+    github: "https://github.com/Akshaysisodia25/s-n-w",
+  },
+  {
+    number: "13",
+    title: "JavaScript Mini Apps",
+    category: "Browser interactions",
+    description: "I practiced DOM events by building a to-do list, a password length indicator and interactive image controls that respond to clicks.",
+    technologies: ["JavaScript", "HTML", "DOM"],
+  },
 ];
 
 export const TECH_STACK = [
   {
     category: "FRONTEND",
     description: "Building responsive, tactile, and high-performance interfaces.",
-    skills: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Tailwind CSS", "Responsive Design"]
+    skills: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "React Native", "Expo", "Tailwind CSS", "Responsive Design"]
   },
   {
     category: "BACKEND",
@@ -92,12 +152,12 @@ export const TECH_STACK = [
   {
     category: "DATABASE",
     description: "Relational modeling, migrations, and query execution.",
-    skills: ["SQL", "PostgreSQL", "Prisma ORM", "Relational Schema Design"]
+    skills: ["SQL", "PostgreSQL", "SQLite", "Supabase", "Prisma ORM", "Relational Schema Design"]
   },
   {
     category: "PROGRAMMING",
     description: "Core languages for algorithmic execution and systems design.",
-    skills: ["Python", "JavaScript"]
+    skills: ["Python", "JavaScript", "TypeScript", "Swift"]
   },
   {
     category: "COMPUTER SCIENCE",
@@ -114,7 +174,7 @@ export const TECH_STACK = [
   {
     category: "DEVELOPER TOOLS",
     description: "Environment, version control, and production workflows.",
-    skills: ["Git", "GitHub", "Vite", "Postman", "VS Code", "Vercel"]
+    skills: ["Git", "GitHub", "Vite", "Postman", "VS Code", "Vercel", "Railway"]
   }
 ];
 

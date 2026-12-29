@@ -72,7 +72,7 @@ export default function Hero({ onOpenResume }) {
             data-cursor="link"
             className="px-7 py-3.5 bg-white text-black font-mono text-xs tracking-[0.2em] font-semibold uppercase hover:bg-silver-200 transition-all duration-300 transform hover:-translate-y-0.5 shadow-[0_0_20px_rgba(255,255,255,0.2)]"
           >
-            EXPLORE SELECTED WORK
+            EXPLORE PROJECTS
           </a>
           <button
             onClick={onOpenResume}
